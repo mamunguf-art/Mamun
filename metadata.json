@@ -1,0 +1,6 @@
+{
+  "name": "BD Daily Assist",
+  "description": "BD Daily Assist by MD MAMUN SARDAR - Emergency helpdesk (999 & 333) and utility assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
